@@ -1,0 +1,1 @@
+derived from [reccmp/isledecomp/isle](https://github.com/isledecomp/isle?tab=LGPL-3.0-1-ov-file)
